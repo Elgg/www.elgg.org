@@ -260,12 +260,12 @@
             "version": "v1.8.7",
             "source": {
                 "type": "git",
-                "url": "https://github.com/harvesthq/chosen-package.git",
+                "url": "git@github.com:harvesthq/bower-chosen.git",
                 "reference": "ad86732b668627c131e61ee8f0e6e9ed52e4db8d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/harvesthq/chosen-package/zipball/ad86732b668627c131e61ee8f0e6e9ed52e4db8d",
+                "url": "https://api.github.com/repos/harvesthq/bower-chosen/zipball/ad86732b668627c131e61ee8f0e6e9ed52e4db8d",
                 "reference": "ad86732b668627c131e61ee8f0e6e9ed52e4db8d"
             },
             "type": "bower-asset-library",
@@ -295,7 +295,7 @@
             "version": "v0.8.3",
             "source": {
                 "type": "git",
-                "url": "https://github.com/flot/flot.git",
+                "url": "git@github.com:flot/flot.git",
                 "reference": "453b017cc5acfd75e252b93e8635f57f4196d45d"
             },
             "dist": {
@@ -1325,12 +1325,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Elgg/community.git",
-                "reference": "de5f7288a4e903dfed4e4e73a9eb838cfd844799"
+                "reference": "07bdc791189db519aedbe9386bba8eab7c9fd934"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Elgg/community/zipball/de5f7288a4e903dfed4e4e73a9eb838cfd844799",
-                "reference": "de5f7288a4e903dfed4e4e73a9eb838cfd844799",
+                "url": "https://api.github.com/repos/Elgg/community/zipball/07bdc791189db519aedbe9386bba8eab7c9fd934",
+                "reference": "07bdc791189db519aedbe9386bba8eab7c9fd934",
                 "shasum": ""
             },
             "require": {
@@ -1360,7 +1360,7 @@
                 "source": "https://github.com/Elgg/community/tree/master",
                 "issues": "https://github.com/Elgg/community/issues"
             },
-            "time": "2026-11-27T09:16:29+00:00"
+            "time": "2026-12-14T13:50:24+00:00"
         },
         {
             "name": "elgg/community_groups",
@@ -1406,16 +1406,16 @@
         },
         {
             "name": "elgg/community_plugins",
-            "version": "2.3.11",
+            "version": "2.3.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Elgg/community_plugins.git",
-                "reference": "286d818a1bb9c1adedc412b4970d49ccea71ddee"
+                "reference": "247c1f7acee89328f35a6b5912eda44106b3880d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Elgg/community_plugins/zipball/286d818a1bb9c1adedc412b4970d49ccea71ddee",
-                "reference": "286d818a1bb9c1adedc412b4970d49ccea71ddee",
+                "url": "https://api.github.com/repos/Elgg/community_plugins/zipball/247c1f7acee89328f35a6b5912eda44106b3880d",
+                "reference": "247c1f7acee89328f35a6b5912eda44106b3880d",
                 "shasum": ""
             },
             "require": {
@@ -1453,10 +1453,10 @@
                 "plugin"
             ],
             "support": {
-                "source": "https://github.com/Elgg/community_plugins/tree/2.3.11",
+                "source": "https://github.com/Elgg/community_plugins/tree/2.3.12",
                 "issues": "https://github.com/Elgg/community_plugins/issues"
             },
-            "time": "2026-09-10T09:18:58+00:00"
+            "time": "2026-12-14T13:49:13+00:00"
         },
         {
             "name": "elgg/community_solr",
